@@ -52,19 +52,6 @@ Compared to repeating the same store/product's demand from 7 days earlier, XGBoo
 
 ---
 
-## Files in This Repo
-
-* `app.py` — Streamlit UI with three tabs:
-  * **Single Item Forecast**: Enter store, product, date, pricing, inventory, and external conditions to get a demand prediction, discounted price vs. competitor comparison, and a stockout/reorder alert.
-  * **Batch CSV Forecast**: Upload a CSV of scenarios and download predictions with `Suggested_Reorder` quantities.
-  * **Model Benchmark**: View test metrics, top feature drivers, and the model comparison table.
-* `features.py` — Shared feature engineering and schema definitions.
-* `train.py` — Trains XGBoost, runs the baseline/model benchmark, and saves portable JSON artifacts (`xgboost_model.json`, `model_metadata.json`, `model_metrics.json`) along with `.pkl` backups.
-* `main.ipynb` — Data exploration, plots, and summary checks.
-* `machine_learning.ipynb` — Notebook wrapper that runs the training pipeline and plots feature importances.
-* `requirements.txt` — Python package list.
-
----
 
 ## Running Locally
 
